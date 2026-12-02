@@ -402,4 +402,221 @@ var QUESTIONS = [
 {sec:"CON", sub:"Ciudadanía y Cívica", q:"La Constitución Política del Perú actualmente vigente fue promulgada en:", o:["1979","1933","1993","2001","1821"], c:2, e:"La Constitución de 1993 reemplazó a la de 1979 y es la que rige actualmente el ordenamiento jurídico peruano."},
 {sec:"CON", sub:"Arte y Cultura", q:"¿Cuál de los siguientes es un instrumento musical típico de la música andina peruana?", o:["El cajón","La zampoña","El violín eléctrico","El saxofón","El acordeón piano"], c:1, e:"La zampoña es un instrumento de viento hecho de cañas de distinto tamaño, característico de la música andina. El cajón, en cambio, es de percusión y de origen afroperuano, propio de la música criolla."},
 {sec:"CON", sub:"Arte y Cultura", q:"Machu Picchu fue declarada Patrimonio Cultural de la Humanidad por:", o:["La OEA","La UNESCO","La ONU, exclusivamente por temas ambientales","El Ministerio de Cultura del Perú, de forma unilateral","La OMS"], c:1, e:"La UNESCO declaró a Machu Picchu Patrimonio Cultural y Natural de la Humanidad en 1983, reconociendo tanto su valor arqueológico como el entorno natural que la rodea."},
-{sec:"CON", sub:"Matemática", q:"¿Cuál es el resultado de simplificar la fracción 
+{sec:"CON", sub:"Matemática", q:"¿Cuál es el resultado de simplificar la fracción 18/24?", o:["2/3","3/4","4/5","5/6","1/2"], c:1, e:"Para simplificar una fracción se divide el numerador y el denominador entre su máximo común divisor, que en este caso es 6: 18÷6=3 y 24÷6=4. La fracción simplificada es 3/4."},
+{sec:"CON", sub:"Matemática", q:"Si un artículo de S/120 tiene un descuento del 20%, ¿cuánto se paga por él?", o:["S/24","S/96","S/100","S/104","S/90"], c:1, e:"Primero se halla el 20% de 120: 120 × 0.20 = 24, que es el descuento. Luego se resta ese descuento al precio original: 120 − 24 = 96 soles, que es lo que finalmente se paga."},
+{sec:"CON", sub:"Matemática", q:"¿Cuál es el valor de x en la ecuación 3x + 7 = 22?", o:["3","4","5","6","7"], c:2, e:"Se despeja x paso a paso: se resta 7 en ambos lados (3x = 22 − 7 = 15) y luego se divide entre 3 (x = 15 ÷ 3 = 5)."},
+{sec:"CON", sub:"Matemática", q:"¿Cuál es el perímetro de un cuadrado cuyo lado mide 7 cm?", o:["14 cm","21 cm","28 cm","49 cm","35 cm"], c:2, e:"El perímetro de un cuadrado es la suma de sus 4 lados iguales, es decir, 4 × lado. Con lado = 7 cm: 4 × 7 = 28 cm."},
+{sec:"CON", sub:"Matemática", q:"En un grupo de 5 estudiantes, las edades son 14, 15, 15, 16 y 15 años. ¿Cuál es la moda de estos datos?", o:["14","15","16","14.5","15.5"], c:1, e:"La moda es el valor que más veces se repite en un conjunto de datos. Aquí, 15 aparece tres veces (más que cualquier otro valor), por lo que 15 es la moda."},
+
+// ===== SECCIÓN 2: RAZONAMIENTO VERBAL (13) =====
+{sec:"RV", sub:"Comprensión lectora", q:"Lee el siguiente texto y responde las preguntas 21 a 24.\n\n\"El reciclaje no solo reduce la cantidad de residuos que llegan a los rellenos sanitarios, sino que también disminuye la demanda de materias primas vírgenes. Sin embargo, su efectividad depende en gran medida de que la separación de los residuos se realice correctamente desde el hogar, pues un material contaminado con restos de comida difícilmente puede reutilizarse.\"\n\n¿Cuál es la idea principal del texto?", o:["El reciclaje es innecesario si existen rellenos sanitarios.","La efectividad del reciclaje depende de una correcta separación inicial de los residuos.","Los materiales contaminados se reciclan con la misma facilidad que los limpios.","El reciclaje solo beneficia a las empresas productoras de materias primas.","Separar los residuos en el hogar es una tarea imposible de realizar."], c:1, e:"Para hallar la idea principal hay que ver qué oración organiza a las demás: la primera presenta un beneficio del reciclaje, pero la segunda, introducida por \"sin embargo\", matiza esa idea señalando que todo depende de separar bien los residuos desde el hogar. Esa segunda idea es la que domina el párrafo, porque explica la condición bajo la cual funciona lo dicho antes."},
+{sec:"RV", sub:"Comprensión lectora", q:"Según el mismo texto, un envase reciclable manchado con restos de comida:", o:["se recicla sin ningún inconveniente","pierde valor como material reciclable","se convierte automáticamente en materia prima virgen","debe desecharse únicamente en rellenos sanitarios de otro país","aumenta la demanda de materias primas vírgenes"], c:1, e:"El texto dice literalmente que un material \"contaminado con restos de comida difícilmente puede reutilizarse\"; si no puede reutilizarse, deja de cumplir su función como reciclable, es decir, pierde valor para ese fin."},
+{sec:"RV", sub:"Comprensión lectora", q:"En el texto, la palabra \"vírgenes\" aplicada a las materias primas se refiere a aquellas que:", o:["han sido recicladas varias veces","provienen directamente de la naturaleza, sin haber sido usadas antes","están contaminadas con residuos orgánicos","ya fueron descartadas en un relleno sanitario","solo existen de forma teórica"], c:1, e:"El texto contrapone el reciclaje con el uso de materias primas vírgenes: si reciclar \"disminuye la demanda\" de ellas, estas deben ser recursos que aún no se han extraído ni utilizado, es decir, recursos nuevos tomados directamente de la naturaleza."},
+{sec:"RV", sub:"Comprensión lectora", q:"¿Cuál sería el título más adecuado para el texto leído?", o:["\"El fin de los rellenos sanitarios\"","\"La importancia de separar correctamente los residuos para reciclar\"","\"Las materias primas vírgenes y su abundancia\"","\"Por qué no se debe reciclar en casa\"","\"Los restos de comida como nuevo material reciclable\""], c:1, e:"Un buen título resume la idea principal sin agregar algo que el texto no dice. La alternativa B recoge justamente esa relación: separar bien los residuos es lo que permite que el reciclaje sea efectivo."},
+{sec:"RV", sub:"Sinónimos", q:"Elige el sinónimo de \"ARDUO\".", o:["Sencillo","Difícil","Rápido","Agradable","Breve"], c:1, e:"\"Arduo\" significa que exige gran esfuerzo o que es muy difícil de realizar; entre las alternativas, \"difícil\" es la que comparte ese significado."},
+{sec:"RV", sub:"Sinónimos", q:"Elige el sinónimo de \"PERSPICAZ\".", o:["Distraído","Agudo","Lento","Confuso","Indiferente"], c:1, e:"\"Perspicaz\" describe a quien percibe o comprende las cosas con rapidez y agudeza; \"agudo\" expresa esa misma cualidad de entendimiento rápido."},
+{sec:"RV", sub:"Sinónimos", q:"Elige el sinónimo de \"EFÍMERO\".", o:["Duradero","Pasajero","Eterno","Sólido","Constante"], c:1, e:"\"Efímero\" describe algo que dura muy poco tiempo; \"pasajero\" comparte ese mismo sentido de brevedad."},
+{sec:"RV", sub:"Antónimos", q:"Elige el antónimo de \"GENEROSO\".", o:["Amable","Tacaño","Cordial","Sincero","Solidario"], c:1, e:"\"Generoso\" describe a quien comparte con facilidad lo que tiene; su opuesto es quien no comparte ni lo necesario, es decir, \"tacaño\". Las demás alternativas son, más bien, cualidades cercanas a \"generoso\", no opuestas."},
+{sec:"RV", sub:"Antónimos", q:"Elige el antónimo de \"OPTIMISTA\".", o:["Alegre","Confiado","Pesimista","Entusiasta","Esperanzado"], c:2, e:"\"Optimista\" es quien tiende a esperar resultados favorables; su antónimo directo es \"pesimista\", quien tiende a esperar resultados desfavorables. Las demás opciones (alegre, confiado, entusiasta, esperanzado) son, en realidad, cercanas al significado de \"optimista\"."},
+{sec:"RV", sub:"Analogías", q:"LLAVE es a PUERTA como CONTRASEÑA es a:", o:["Candado","Cuenta digital","Ventana","Libro","Teléfono"], c:1, e:"El par base tiene la relación \"objeto que da acceso a\": la llave da acceso a una puerta. Buscando esa misma relación entre las opciones, la contraseña es lo que da acceso a una cuenta digital, no a un candado (que se abriría más bien con una llave o clave física)."},
+{sec:"RV", sub:"Analogías", q:"MÉDICO es a PACIENTE como PROFESOR es a:", o:["Pizarra","Estudiante","Escuela","Examen","Libro"], c:1, e:"El par base tiene la relación \"profesional que atiende a\": el médico atiende al paciente. Del mismo modo, el profesor enseña al estudiante; las demás opciones (pizarra, escuela, examen, libro) son herramientas o lugares, no la persona atendida."},
+{sec:"RV", sub:"Completar oraciones", q:"A pesar de haber estudiado toda la noche, Luis ___ aprobó el examen, con la nota más baja posible.", o:["felizmente","apenas","completamente","rápidamente","nunca"], c:1, e:"La frase \"con la nota más baja posible\" indica un resultado mínimo a pesar del esfuerzo; el conector debe transmitir esa idea de que el logro fue por muy poco margen, y \"apenas\" es el que expresa justamente eso."},
+{sec:"RV", sub:"Completar oraciones", q:"El equipo perdió el primer partido; ___, se clasificó gracias a su desempeño en los siguientes encuentros.", o:["por ello","sin embargo","es decir","en consecuencia","debido a esto"], c:1, e:"Hay una oposición entre perder el primer partido y clasificar después; el conector debe introducir ese contraste, y \"sin embargo\" es el único de las opciones que señala una idea opuesta a la anterior (las demás, como \"por ello\" o \"en consecuencia\", indican causa-efecto, no contraste)."},
+
+// ===== SECCIÓN 3: RAZONAMIENTO MATEMÁTICO (9) =====
+{sec:"RM", sub:"Sucesiones", q:"En la sucesión 5, 11, 23, 47, ___, ¿qué número continúa?", o:["71","95","94","83","101"], c:1, e:"Para hallar el patrón se observa cómo pasa cada término al siguiente: 11 = 5×2+1, 23 = 11×2+1, 47 = 23×2+1. La regla es \"multiplicar por 2 y sumar 1\". Aplicándola al último término: 47×2+1 = 95."},
+{sec:"RM", sub:"Problemas de planteo", q:"Un tanque se llena con una llave en 6 horas y con otra en 3 horas. Si se abren ambas llaves al mismo tiempo, ¿en cuánto tiempo se llenará el tanque?", o:["1 hora","1.5 horas","2 horas","2.5 horas","3 horas"], c:2, e:"La primera llave llena 1/6 del tanque por hora y la segunda llena 1/3 por hora. Juntas llenan 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2 del tanque cada hora. Si llenan la mitad del tanque en una hora, el tanque completo tarda 2 horas."},
+{sec:"RM", sub:"Edades", q:"La edad de Ana es el doble de la edad de Beto. Si la suma de sus edades es 36 años, ¿cuál es la edad de Beto?", o:["10","12","14","16","18"], c:1, e:"Se llama x a la edad de Beto; entonces la de Ana es 2x. Su suma es x + 2x = 3x, y esto es igual a 36: 3x=36, por lo que x=12. Beto tiene 12 años (y Ana, 24)."},
+{sec:"RM", sub:"Probabilidad", q:"Se lanza un dado de seis caras. ¿Cuál es la probabilidad de obtener un número mayor que 4?", o:["1/6","1/3","1/2","2/3","5/6"], c:1, e:"Un dado tiene 6 resultados posibles (1 al 6). Los resultados favorables, mayores que 4, son el 5 y el 6: 2 casos. La probabilidad es casos favorables entre casos posibles: 2/6, que simplificado es 1/3."},
+{sec:"RM", sub:"Geometría", q:"Un terreno rectangular tiene un perímetro de 60 m. Si el largo mide el doble que el ancho, ¿cuál es el área del terreno?", o:["100 m²","150 m²","200 m²","180 m²","120 m²"], c:2, e:"Se llama \"a\" al ancho; el largo es 2a. El perímetro de un rectángulo es 2(largo+ancho): 2(2a+a)=6a=60, de donde a=10 m y el largo es 20 m. El área se calcula como largo×ancho: 20×10=200 m²."},
+{sec:"RM", sub:"Porcentajes", q:"Si el precio de un producto aumentó de S/50 a S/65, ¿cuál fue el porcentaje de incremento?", o:["15%","20%","25%","30%","35%"], c:3, e:"El incremento en soles es 65−50=15. El porcentaje de incremento se halla dividiendo ese aumento entre el valor inicial: 15/50=0.30, es decir, un 30% de incremento."},
+{sec:"RM", sub:"Combinatoria", q:"En una reunión hay 8 personas y cada una saluda de mano a todas las demás exactamente una vez. ¿Cuántos saludos se realizan en total?", o:["16","24","28","32","56"], c:2, e:"Cada saludo involucra a 2 personas distintas, y el orden no importa (A saluda a B es el mismo saludo que B a A). El número de combinaciones de 8 personas tomadas de 2 en 2 es (8×7)/(2×1)=56/2=28 saludos."},
+{sec:"RM", sub:"Reparto proporcional", q:"Tres amigos reparten una ganancia de S/900 en partes proporcionales a 2, 3 y 4. ¿Cuánto recibe el que tiene la parte mayor?", o:["S/200","S/300","S/400","S/450","S/500"], c:2, e:"Las partes se escriben como 2k, 3k y 4k. Su suma debe ser igual a la ganancia total: 2k+3k+4k=9k=900, por lo que k=100. La parte mayor corresponde a 4k=4×100=400 soles."},
+{sec:"RM", sub:"Conteo", q:"¿Cuántos números pares de dos cifras existen entre 10 y 98, inclusive?", o:["40","42","44","45","49"], c:3, e:"Los números pares de dos cifras forman la sucesión 10, 12, 14, ..., 98, con una diferencia constante de 2 entre cada término. La cantidad de términos se calcula con (último−primero)/diferencia + 1: (98−10)/2 + 1 = 44+1 = 45 números."},
+
+// ===== SECCIÓN 4: CULTURA GENERAL (8) =====
+{sec:"CG", sub:"Geografía mundial", q:"¿En qué continente se encuentra Egipto, cuna de una de las civilizaciones más antiguas del mundo?", o:["Asia","África","Europa","Oceanía","América"], c:1, e:"Egipto se ubica en el extremo noreste del continente africano, atravesado por el río Nilo, donde se desarrolló una de las civilizaciones más antiguas de la humanidad."},
+{sec:"CG", sub:"Ciencia", q:"¿Cuál de los siguientes científicos formuló la teoría de la relatividad?", o:["Isaac Newton","Albert Einstein","Charles Darwin","Galileo Galilei","Nikola Tesla"], c:1, e:"Albert Einstein publicó la relatividad especial en 1905 y la relatividad general en 1915, cambiando la forma de entender el espacio, el tiempo y la gravedad frente a la física clásica de Newton."},
+{sec:"CG", sub:"Organismos internacionales", q:"¿Qué organismo internacional tiene como objetivo principal mantener la paz y la seguridad entre las naciones?", o:["La OMS","La UNESCO","La ONU","El FMI","La OMC"], c:2, e:"La Organización de las Naciones Unidas (ONU), creada en 1945, tiene como propósito principal mantener la paz y la seguridad internacionales y fomentar la cooperación entre los países. La OMS se enfoca en salud, la UNESCO en educación y cultura, el FMI en finanzas y la OMC en comercio."},
+{sec:"CG", sub:"Geografía mundial", q:"¿Cuál es el océano más extenso del planeta?", o:["Atlántico","Índico","Ártico","Pacífico","Antártico"], c:3, e:"El océano Pacífico, ubicado entre América, Asia y Oceanía, es el más extenso y profundo del planeta: cubre aproximadamente un tercio de la superficie terrestre, más que cualquier otro océano."},
+{sec:"CG", sub:"Literatura", q:"¿Quién escribió la obra \"Cien años de soledad\"?", o:["Mario Vargas Llosa","Gabriel García Márquez","Pablo Neruda","Jorge Luis Borges","Julio Cortázar"], c:1, e:"\"Cien años de soledad\" fue escrita por el colombiano Gabriel García Márquez, Premio Nobel de Literatura en 1982, y es considerada la obra cumbre del llamado \"realismo mágico\"."},
+{sec:"CG", sub:"Ciencia", q:"¿Cuál de los siguientes fenómenos naturales se origina directamente por el movimiento súbito de placas tectónicas?", o:["Tsunami","Huracán","Sismo","Sequía","Granizada"], c:2, e:"Un sismo (terremoto) ocurre cuando se libera energía de forma súbita por el desplazamiento de placas tectónicas. Un tsunami puede producirse después, como consecuencia de un sismo bajo el mar, pero no es el fenómeno que se origina directamente del movimiento de placas."},
+{sec:"CG", sub:"Historia mundial", q:"¿En qué año finalizó la Segunda Guerra Mundial?", o:["1918","1939","1950","1945","1962"], c:3, e:"La Segunda Guerra Mundial, iniciada en 1939, terminó en 1945 con la rendición de Alemania en mayo y la de Japón en setiembre de ese año."},
+{sec:"CG", sub:"Patrimonio cultural", q:"¿Cuál de las siguientes es considerada una de las siete maravillas del mundo moderno, elegidas en 2007?", o:["La Torre Eiffel","Machu Picchu","El Big Ben","La Torre de Pisa","La Estatua de la Libertad"], c:1, e:"En una votación mundial organizada en 2007, Machu Picchu fue elegida como una de las nuevas siete maravillas del mundo moderno, junto con monumentos como la Gran Muralla China y el Coliseo Romano."}
+];
+
+var SECTION_MAP = {};
+SECTIONS.forEach(function(s){ SECTION_MAP[s.id] = s.name; });
+
+var state = { idx:0, score:0, answers:[], order:[] };
+
+function shuffleOrder(){
+  var arr = QUESTIONS.map(function(_,i){return i;});
+  for(var i=arr.length-1;i>0;i--){
+    var j = Math.floor(Math.random()*(i+1));
+    var t = arr[i]; arr[i]=arr[j]; arr[j]=t;
+  }
+  return arr;
+}
+
+function buildSectionGrid(){
+  var grid = document.getElementById("sec-grid");
+  var counts = {};
+  QUESTIONS.forEach(function(q){ counts[q.sec] = (counts[q.sec]||0)+1; });
+  grid.innerHTML = SECTIONS.map(function(s){
+    return '<div class="sec-chip"><b>'+s.name+'</b><br>'+(counts[s.id]||0)+' preguntas</div>';
+  }).join("");
+}
+
+function startQuiz(){
+  state = { idx:0, score:0, answers:[], order: shuffleOrder() };
+  document.getElementById("screen-intro").hidden = true;
+  document.getElementById("screen-results").hidden = true;
+  document.getElementById("screen-quiz").hidden = false;
+  renderQuestion();
+}
+
+function renderQuestion(){
+  var qi = state.order[state.idx];
+  var q = QUESTIONS[qi];
+  document.getElementById("progress-text").textContent = "Pregunta "+(state.idx+1)+" de "+state.order.length;
+  document.getElementById("progress-fill").style.width = ((state.idx)/state.order.length*100)+"%";
+  document.getElementById("subject-tag").textContent = SECTION_MAP[q.sec] + (q.sub ? " · "+q.sub : "");
+  document.getElementById("score-live").textContent = "Aciertos: "+state.score;
+  document.getElementById("question-text").textContent = q.q;
+
+  var letters = ["A","B","C","D","E"];
+  var optsEl = document.getElementById("options");
+  optsEl.innerHTML = "";
+  q.o.forEach(function(text, i){
+    var btn = document.createElement("button");
+    btn.className = "opt";
+    btn.type = "button";
+    btn.dataset.idx = i;
+    btn.innerHTML = '<span class="letter">'+letters[i]+'</span><span>'+text+'</span>';
+    btn.addEventListener("click", function(){ selectOption(i); });
+    optsEl.appendChild(btn);
+  });
+
+  document.getElementById("feedback").className = "feedback";
+  document.getElementById("feedback").textContent = "";
+  document.getElementById("btn-confirm").disabled = true;
+  document.getElementById("btn-confirm").hidden = false;
+  document.getElementById("btn-next").hidden = true;
+
+  state.selected = null;
+  state.confirmed = false;
+}
+
+function selectOption(i){
+  if(state.confirmed) return;
+  state.selected = i;
+  document.querySelectorAll(".opt").forEach(function(el){
+    el.classList.toggle("selected", parseInt(el.dataset.idx,10) === i);
+  });
+  document.getElementById("btn-confirm").disabled = false;
+}
+
+function confirmAnswer(){
+  if(state.selected === null || state.confirmed) return;
+  state.confirmed = true;
+  var qi = state.order[state.idx];
+  var q = QUESTIONS[qi];
+  var isCorrect = state.selected === q.c;
+  if(isCorrect) state.score++;
+
+  document.querySelectorAll(".opt").forEach(function(el){
+    var i = parseInt(el.dataset.idx,10);
+    el.disabled = true;
+    if(i === q.c) el.classList.add("correct");
+    else if(i === state.selected) el.classList.add("incorrect");
+  });
+
+  var fb = document.getElementById("feedback");
+  fb.className = "feedback show " + (isCorrect ? "ok" : "no");
+  fb.textContent = (isCorrect ? "Correcto. " : "Incorrecto. ") + q.e;
+
+  document.getElementById("score-live").textContent = "Aciertos: "+state.score;
+  document.getElementById("btn-confirm").hidden = true;
+  document.getElementById("btn-next").hidden = false;
+
+  state.answers.push({sec:q.sec, sub:q.sub, q:q.q, options:q.o, correctIdx:q.c, selectedIdx:state.selected, ok:isCorrect, e:q.e});
+}
+
+function nextQuestion(){
+  state.idx++;
+  if(state.idx >= state.order.length){
+    showResults();
+  } else {
+    renderQuestion();
+  }
+}
+
+function showResults(){
+  document.getElementById("screen-quiz").hidden = true;
+  document.getElementById("screen-results").hidden = false;
+
+  var total = state.order.length;
+  var pct = Math.round(state.score/total*100);
+  document.getElementById("final-score").textContent = state.score+" / "+total;
+  document.getElementById("final-pct").textContent = pct+"% de respuestas correctas";
+
+  var benchmarkGoal = 70;
+  var benchmarkEl = document.getElementById("benchmark-note");
+  if(benchmarkEl){
+    var reached = pct >= benchmarkGoal;
+    benchmarkEl.textContent = "La USMP no exige una nota mínima fija: se ingresa por orden de mérito hasta cubrir las vacantes de cada carrera, así que esto no determina si \"apruebas\" o no. Como referencia orientativa de práctica, una meta razonable es llegar a "+benchmarkGoal+"% o más de aciertos" + (reached ? " — ¡la alcanzaste!" : " — todavía te falta para llegar a esa meta, sigue practicando.");
+  }
+
+  var perSection = {};
+  SECTIONS.forEach(function(s){ perSection[s.id] = {ok:0,total:0}; });
+  state.answers.forEach(function(ans){
+    perSection[ans.sec].total++;
+    if(ans.ok) perSection[ans.sec].ok++;
+  });
+
+  var barsEl = document.getElementById("area-bars");
+  barsEl.innerHTML = SECTIONS.map(function(s){
+    var d = perSection[s.id];
+    var pct = d.total ? Math.round(d.ok/d.total*100) : 0;
+    return '<div class="bar-row">'
+      + '<div class="bar-label"><span class="name">'+s.name+'</span><span class="frac">'+d.ok+' de '+d.total+' correctas</span></div>'
+      + '<div class="bar-label" style="text-align:right;font-variant-numeric:tabular-nums;">'+pct+'%</div>'
+      + '<div class="bar-track bar-track-row"><div class="bar-fill" style="width:'+pct+'%;"></div></div>'
+      + '</div>';
+  }).join("");
+
+  var letters = ["A","B","C","D","E"];
+  var reviewEl = document.getElementById("review-list");
+  reviewEl.innerHTML = state.answers.map(function(ans, idx){
+    var yourAns = letters[ans.selectedIdx]+". "+ans.options[ans.selectedIdx];
+    var rightAns = letters[ans.correctIdx]+". "+ans.options[ans.correctIdx];
+    var statusHtml = ans.ok
+      ? '<span class="ok-text">✓ Correcta</span>'
+      : '<span class="no-text">✗ Incorrecta</span>';
+    var ansHtml = '<div class="review-ans">'
+      + '<div>'+statusHtml+' — Tu respuesta: <b>'+yourAns+'</b></div>'
+      + (ans.ok ? '' : '<div style="margin-top:3px;"><span class="ok-text">Respuesta correcta:</span> <b>'+rightAns+'</b></div>')
+      + '</div>';
+    return '<div class="review-item">'
+      + '<div class="review-sub">'+SECTION_MAP[ans.sec]+(ans.sub ? " · "+ans.sub : "")+' · Pregunta '+(idx+1)+'</div>'
+      + '<div class="review-q">'+ans.q+'</div>'
+      + ansHtml
+      + '<p class="muted" style="font-size:12.5px;margin-top:8px;"><b style="color:var(--ink);">Cómo se resuelve: </b>'+ans.e+'</p>'
+      + '</div>';
+  }).join("");
+}
+
+function resetToIntro(){
+  document.getElementById("screen-results").hidden = true;
+  document.getElementById("screen-intro").hidden = false;
+}
+
+buildSectionGrid();
+document.getElementById("btn-start").addEventListener("click", startQuiz);
+document.getElementById("btn-confirm").addEventListener("click", confirmAnswer);
+document.getElementById("btn-next").addEventListener("click", nextQuestion);
+document.getElementById("btn-retry").addEventListener("click", resetToIntro);
+
+})();
+</script>
